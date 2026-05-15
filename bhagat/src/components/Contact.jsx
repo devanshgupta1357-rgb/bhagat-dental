@@ -84,7 +84,7 @@ export default function Contact() {
             {/* Map */}
             <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-sm" style={{ height: '280px' }}>
               <a
-                href="https://maps.google.com/?q=Laxmi+Narayan+Plaza,+Bori,+Maharashtra+441108"
+                href="https://maps.app.goo.gl/A7ZCayY34TQ5XZ3w8"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="absolute top-3 left-3 z-10 flex items-center gap-1.5 bg-white rounded-xl shadow-md px-3 py-2 text-sm font-medium text-[#2563EB] hover:bg-blue-50 transition-colors border border-slate-100"
@@ -96,7 +96,7 @@ export default function Contact() {
               </a>
               <iframe
                 title="Clinic Location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.5!2d79.1!3d21.1!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDA2JzAwLjAiTiA3OcKwMDYnMDAuMCJF!5e0!3m2!1sen!2sin!4v1"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3726.685323761991!2d79.00310807555567!3d20.924976180698483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4981d02100001%3A0x4f3460b86fd07c43!2sDr%20Bhagat%20Dental%20Clinic!5e0!3m2!1sen!2sin!4v1778876795929!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
